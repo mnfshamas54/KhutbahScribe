@@ -1,0 +1,6 @@
+{
+  "name": "KhutbahScribe",
+  "description": "Aplikasi transkripsi audio khutbah berakurasi tinggi dengan ringkasan otomatis bahasa Indonesia dan poin refleksi jamaah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
